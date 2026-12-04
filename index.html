@@ -146,7 +146,7 @@ canvas{height:96px;border:6px solid #0a1a15;border-radius:14px;
   <header>
     <h1>Driftwire<small>Air synth · model A1</small></h1>
     <div class="hbtns">
-      <button id="fs" type="button" aria-label="Toggle full screen">⛶ Full screen</button>
+      <button id="fs" type="button" aria-label="Toggle full screen">⛶</button>
       <button id="power" type="button" aria-pressed="false"><i></i><span>Power</span></button>
     </div>
   </header>
@@ -219,7 +219,7 @@ canvas{height:96px;border:6px solid #0a1a15;border-radius:14px;
     if(on){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
     else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}
   });
-  function sync(){fs.textContent=(document.fullscreenElement||document.webkitFullscreenElement)?'✕ Exit full screen':'⛶ Full screen'}
+  function sync(){fs.setAttribute('aria-pressed',!!(document.fullscreenElement||document.webkitFullscreenElement))}
   document.addEventListener('fullscreenchange',sync);
   document.addEventListener('webkitfullscreenchange',sync);
 })();
