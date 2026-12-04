@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.528
+This is Driftwire,
+
+2
+00:00:01.528 --> 00:00:05.524
+an air synth you play by sliding a finger or a mouse across the panel.
+
+3
+00:00:05.524 --> 00:00:06.665
+Here's how it works.
+
+4
+00:00:07.567 --> 00:00:09.010
+Start with the Power switch.
+
+5
+00:00:09.010 --> 00:00:09.990
+The lamp lights up,
+
+6
+00:00:09.990 --> 00:00:13.135
+and the little scope at the top shows the wave you're making.
+
+7
+00:00:14.333 --> 00:00:16.363
+The big touch field is where you play.
+
+8
+00:00:16.363 --> 00:00:19.674
+Move left and right to change the pitch, across three octaves.
+
+9
+00:00:19.674 --> 00:00:22.611
+Move up to make it louder, and down to make it quieter.
+
+10
+00:00:23.800 --> 00:00:26.675
+If you want to play a tune, use the ribbon underneath.
+
+11
+00:00:26.675 --> 00:00:30.349
+It covers two octaves, and the note name and frequency show above it.
+
+12
+00:00:31.533 --> 00:00:34.904
+Turn on Hold, and the note keeps sounding after you lift your finger.
+
+13
+00:00:36.100 --> 00:00:38.428
+In the Voice section, pick a wave shape.
+
+14
+00:00:38.428 --> 00:00:39.766
+Sine is soft and round.
+
+15
+00:00:39.766 --> 00:00:42.094
+Square and saw are brighter and buzzier.
+
+16
+00:00:42.094 --> 00:00:44.655
+Range moves everything down or up an octave.
+
+17
+00:00:45.867 --> 00:00:47.661
+Snap to notes keeps you in tune.
+
+18
+00:00:47.661 --> 00:00:51.025
+Switch it off, and the pitch slides freely, like a theremin.
+
+19
+00:00:51.025 --> 00:00:54.052
+Glide sets how smoothly one note slides into the next,
+
+20
+00:00:54.052 --> 00:00:57.024
+and Fade sets how long a note rings after you let go.
+
+21
+00:00:58.233 --> 00:00:59.496
+Wobble adds vibrato.
+
+22
+00:00:59.496 --> 00:01:02.905
+Speed sets how fast it wavers, and Depth sets how far.
+
+23
+00:01:04.100 --> 00:01:05.621
+Echo repeats what you play.
+
+24
+00:01:05.621 --> 00:01:09.225
+Time is the gap between repeats, Repeats sets how many you hear,
+
+25
+00:01:09.225 --> 00:01:11.140
+and Mix sets how loud the echo is.
+
+26
+00:01:14.033 --> 00:01:16.135
+To turn any knob, drag it up or down.
+
+27
+00:01:16.135 --> 00:01:18.748
+You can also tab to it and use the arrow keys.
+
+28
+00:01:19.933 --> 00:01:23.009
+Open index.html in your browser to start playing.
+
+29
+00:01:23.009 --> 00:01:26.461
+The code is on GitHub, in the driftwire air synth repo.

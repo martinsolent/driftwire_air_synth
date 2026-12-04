@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Driftwire Air Synth</title>
+<meta name="description" content="Driftwire is a one-voice touch synth with a scope, a touch field, a note ribbon, and Voice, Wobble and Echo controls. Watch the narrated walkthrough.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Sometype+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: dark;
+  --wood:#17110c;
+  --panel:#16382f;
+  --bay:#1e4a3e;
+  --ink:#f1e9d2;
+  --dim:#b9c4b0;
+  --brass:#d9a441;
+  --lamp:#ffb52e;
+  --trace:#8fe3c0;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --mono:"Sometype Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(ellipse at 50% 0,#2a1d12 0,var(--wood) 60%) fixed;color:var(--ink);font-family:var(--mono);font-size:16px;line-height:1.6}
+a{color:var(--lamp)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--trace);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+header{display:flex;flex-direction:column;gap:18px;margin-bottom:28px}
+.plate{align-self:flex-start;background:linear-gradient(180deg,#e9c66e,#b98a2e 55%,#d9a441);color:#2a1c08;padding:12px 20px 13px;border-radius:4px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 3px 6px rgba(0,0,0,.5)}
+.plate h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,54px);letter-spacing:-.02em;line-height:1;margin:0}
+.plate small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-top:8px;color:#4a3410}
+.lede{font-size:clamp(17px,2.2vw,20px);max-width:720px;margin:0;color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:6px;text-decoration:none;font-weight:700;letter-spacing:.04em;
+  border:1px solid #0a1c17;box-shadow:0 3px 0 #0a1c17;color:#2a1c08;background:linear-gradient(#efe6cc,#c9bb93)}
+.btn:hover{background:linear-gradient(#f6efda,#d4c7a0)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0a1c17}
+.btn i{width:10px;height:10px;border-radius:50%;background:var(--lamp);box-shadow:0 0 8px 2px rgba(255,181,46,.8)}
+.btn.alt{background:linear-gradient(#27584a,#143229);color:var(--ink)}
+.btn.alt:hover{background:linear-gradient(#2f6656,#183a30)}
+.btn.alt i{background:var(--trace);box-shadow:0 0 8px 2px rgba(143,227,192,.6)}
+.screen{background:#0a1a15;border-radius:16px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);border:2px solid #4a3410}
+video{display:block;width:100%;height:auto;border-radius:9px;background:#000;aspect-ratio:16/9}
+.caption{font-size:13px;color:var(--dim);margin:10px 4px 0}
+.panel{background:var(--panel);border-radius:6px;padding:28px 24px;margin-top:36px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.1)}
+h2{font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:-.01em;margin:0 0 14px;color:var(--ink)}
+.steps{margin:0;padding-left:1.4em}
+.steps li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+.bay{border:1px solid rgba(241,233,210,.5);border-radius:6px;padding:22px 16px 14px;position:relative}
+.bay h3{position:absolute;top:-11px;left:12px;margin:0;background:var(--panel);padding:0 8px;font-size:13px;font-weight:400;letter-spacing:.18em;text-transform:uppercase}
+.bay p{margin:0;font-size:15px;color:var(--dim)}
+.bay b{color:var(--ink);font-weight:700}
+kbd{font-family:var(--mono);font-size:.9em;background:#0a1c17;border:1px solid #2b5a4c;border-radius:4px;padding:1px 6px}
+footer{margin-top:36px;font-size:14px;color:var(--dim);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media (prefers-reduced-motion:reduce){.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="plate"><h1>Driftwire</h1><small>Air synth · model A1</small></div>
+    <p class="lede">A one-voice synth you play by sliding a finger or a mouse across the panel. Swoop like a theremin on the touch field, play tunes on the note ribbon, and shape the sound with the Voice, Wobble and Echo controls.</p>
+    <div class="actions">
+      <a class="btn" href="index.html"><i></i>Open Driftwire</a>
+      <a class="btn alt" href="https://github.com/martinsolent/driftwire_air_synth"><i></i>View the repo on GitHub</a>
+      <a class="btn alt" href="https://github.com/martinsolent/driftwire_air_synth#readme"><i></i>Read the README</a>
+    </div>
+  </header>
+
+  <section class="screen" aria-label="Video walkthrough">
+    <video controls preload="metadata" playsinline poster="assets/driftwire-poster.jpg">
+      <source src="assets/driftwire-overview.mp4" type="video/mp4">
+      <track kind="captions" src="assets/driftwire-overview.vtt" srclang="en" label="English" default>
+      Your browser can't play this video. You can <a href="assets/driftwire-overview.mp4">download it</a> instead.
+    </video>
+  </section>
+  <p class="caption">A narrated tour of every control, just under a minute and a half long. Captions are switched on; turn them off from the video controls.</p>
+
+  <section class="panel">
+    <h2>Start playing</h2>
+    <ol class="steps">
+      <li><a href="index.html">Open Driftwire</a>, or download the repo and open <code>index.html</code> in any modern browser.</li>
+      <li>Press <b>Power</b>. The lamp lights and the scope comes on.</li>
+      <li>Drag across the cream touch field. Left to right is pitch, and up is louder.</li>
+      <li>Try the note ribbon underneath for tunes, then work through the controls below.</li>
+    </ol>
+  </section>
+
+  <section class="panel">
+    <h2>What the controls do</h2>
+    <div class="grid">
+      <div class="bay"><h3>Field</h3><p>Three octaves from left to right. Move up to get louder and down to get quieter.</p></div>
+      <div class="bay"><h3>Ribbon</h3><p>Two octaves starting on C. The note name and frequency show above it.</p></div>
+      <div class="bay"><h3>Voice</h3><p><b>Wave</b> picks sine, triangle, square or saw. <b>Range</b> shifts everything an octave. <b>Glide</b> slides between notes and <b>Fade</b> sets how long a note rings. <b>Hold</b> keeps it sounding, and <b>Snap to notes</b> keeps you in tune.</p></div>
+      <div class="bay"><h3>Wobble</h3><p>Vibrato. <b>Speed</b> is how fast the pitch wavers and <b>Depth</b> is how far.</p></div>
+      <div class="bay"><h3>Echo</h3><p><b>Time</b> is the gap between repeats, <b>Repeats</b> is how many you hear, and <b>Mix</b> is how loud the echo is.</p></div>
+      <div class="bay"><h3>Knobs</h3><p>Drag up or down to turn them. Or press <kbd>Tab</kbd> to reach a knob and use the arrow keys.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Driftwire Air Synth · built with the Web Audio API in a single HTML file</span>
+    <span><a href="index.html">Play</a> · <a href="https://github.com/martinsolent/driftwire_air_synth">GitHub repo</a></span>
+  </footer>
+</div>
+</body>
+</html>
