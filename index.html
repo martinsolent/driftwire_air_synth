@@ -135,6 +135,9 @@ canvas{height:96px;border:6px solid #0a1a15;border-radius:14px;
   background:linear-gradient(#2a1c08,#2a1c08) 50% 3px/3px 14px no-repeat,
     radial-gradient(circle at 50% 40%,#fff9e2,#d9cca3 62%,#9c8f69);
   box-shadow:0 3px 5px rgba(0,0,0,.6),0 0 0 2px #0a1c17;transform:rotate(var(--a,0deg))}
+.hbtns{display:flex;gap:10px;align-items:center}
+#fs{background:transparent;border:1px solid var(--brass);border-radius:6px;padding:10px 14px;font-weight:700;color:inherit;cursor:pointer;font:inherit}
+#fs[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -142,7 +145,10 @@ canvas{height:96px;border:6px solid #0a1a15;border-radius:14px;
 <main class="panel">
   <header>
     <h1>Driftwire<small>Air synth · model A1</small></h1>
-    <button id="power" type="button" aria-pressed="false"><i></i><span>Power</span></button>
+    <div class="hbtns">
+      <button id="fs" type="button" aria-label="Toggle full screen">⛶ Full screen</button>
+      <button id="power" type="button" aria-pressed="false"><i></i><span>Power</span></button>
+    </div>
   </header>
 
   <canvas id="scope" aria-label="Waveform display"></canvas>
@@ -205,6 +211,18 @@ canvas{height:96px;border:6px solid #0a1a15;border-radius:14px;
 </div>
 
 <script>
+(function(){
+  var fs=document.getElementById('fs'),de=document.documentElement;
+  if(!(de.requestFullscreen||de.webkitRequestFullscreen)){fs.hidden=true}
+  fs.addEventListener('click',function(){
+    var on=document.fullscreenElement||document.webkitFullscreenElement;
+    if(on){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+    else{(de.requestFullscreen||de.webkitRequestFullscreen).call(de)}
+  });
+  function sync(){fs.textContent=(document.fullscreenElement||document.webkitFullscreenElement)?'✕ Exit full screen':'⛶ Full screen'}
+  document.addEventListener('fullscreenchange',sync);
+  document.addEventListener('webkitfullscreenchange',sync);
+})();
 (function(){
   var DEF = {
     glide:  {min:0,   max:0.6, val:0.08, fmt:function(v){return Math.round(v*1000)+' ms'}},
